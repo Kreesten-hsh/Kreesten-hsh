@@ -1,130 +1,115 @@
 <div align="center">
 
-<!-- HEADER BANNER -->
-<a href="https://github.com/Kreesten-hsh">
-  <img src="./assets/header.svg" width="100%" alt="Kreesten Agboton - Software & Cybersecurity"/>
-</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+    <img src="./assets/header-light.svg" width="100%" alt="Kreesten Agboton - Web and Mobile Developer" />
+  </picture>
 
-<br/><br/>
+  <br/><br/>
 
-<!-- TERMINAL TYPING ANIMATION -->
-<a href="https://github.com/Kreesten-hsh">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1200&color=00FF88&center=true&vCenter=true&width=700&lines=%24+systemctl+status+sentinel-soc.service+--active;%24+Correlating+multi-source+telemetry%3A+Sysmon+%7C+Suricata+%7C+WinEvents;%24+Mitigating+mobile+fraud+with+BENIN-CYBER-SHIELD;%24+Building+cross-platform+apps+with+Flutter+%26+React+Native;%24+Deterministic+detection+%26+Zero+Trust+engineering;" alt="Typing SVG" />
-</a>
+  <a href="mailto:akreesten@gmail.com">
+    <img src="https://img.shields.io/badge/Email-akreesten%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=2DD4BF" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Cotonou%2C%20Benin-0F172A?style=flat-square&logo=googlemaps&logoColor=38BDF8" alt="Location" />
+  <img src="https://img.shields.io/badge/Availability-Full--Time%20%C2%B7%20Hybrid%20%2F%20Remote-0F766E?style=flat-square" alt="Availability" />
 
-<br/><br/>
+</div>
 
-<!-- CONTACT & IDENTITY BADGES -->
-<a href="https://github.com/Kreesten-hsh">
-  <img src="https://img.shields.io/badge/GitHub-Kreesten--hsh-0b1329?style=flat-square&logo=github&logoColor=00FF88" alt="GitHub" />
-</a>
-<a href="mailto:akreesten@gmail.com">
-  <img src="https://img.shields.io/badge/Email-akreesten%40gmail.com-0b1329?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
-</a>
-<a href="https://www.linkedin.com/in/kreesten-agboton-4817a1382/">
-  <img src="https://img.shields.io/badge/LinkedIn-Kreesten%20Agboton-0b1329?style=flat-square&logo=linkedin&logoColor=0077B5" alt="LinkedIn" />
-</a>
-<img src="https://img.shields.io/badge/Location-Benin%20%7C%20Remote-0b1329?style=flat-square&logo=googlemaps&logoColor=34A853" alt="Location" />
+<br/>
 
+I design and ship cross-platform mobile apps (Flutter, React Native) and full-stack web platforms (Laravel, React, FastAPI). Currently leading web platform development at SUZTECH SARL in Benin while completing a BSc in Computer Science at HECM (thesis defended with Distinction).
+
+### Currently
+
+- **In production:** Leading the 3-in-1 company platform at SUZTECH SARL (`Laravel 12`, `Inertia.js v2`, `React 18`, `Docker`).
+- **Mobile & offline-first:** Building Android/iOS apps with local caching (`Hive`, `SQLite`, `AsyncStorage`) and native Android bridges (`VpnService`, `NotificationListenerService`).
+- **Engineering discipline:** Writing automated tests (`Pest PHP`, `pytest`, `Vitest`), strict TypeScript, and RBAC/API security by default.
+
+---
+
+### Core Tech Stack
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,react,ts,laravel,php,nodejs,python,fastapi,postgres,mongodb,docker,linux,git&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,dart,react,ts,laravel,php,nodejs,python,fastapi,postgres,mongodb,docker,linux,git&theme=light">
+    <img src="https://skillicons.dev/icons?i=flutter,dart,react,ts,laravel,php,nodejs,python,fastapi,postgres,mongodb,docker,linux,git&theme=light" alt="Core Tech Stack" />
+  </picture>
 </div>
 
 ---
 
-### ⚡ `$ whoami --identity`
-
-```yaml
-Operator: "Kreesten Eddy Agboton"
-Handle: "@Kreesten-hsh"
-Focus: "Full-Stack Development (Web & Mobile), Defensive Cybersecurity & Applied AI"
-Academic_Background: "BSc in Computer Science & Software Engineering (HECM Cotonou)"
-Goal: "Seeking International Engineering Internships & Collaborative Research"
-
-Core_Competencies:
-  - Detection_Engineering: "Automated Tier-2/3 SOC alert triage & causal IOC correlation"
-  - Fraud_Mitigation: "Mobile scam analysis, SMS phishing classification & evidence packaging"
-  - Cross_Platform_Mobile: "Flutter (Dart) & React Native (CLI, TypeScript) applications"
-  - Backend_Engineering: "Asynchronous APIs, rate-limiting, authentication & database design"
-
-Environment_and_Stack:
-  Operating_Systems: "Debian / Linux Mint / Kali Linux"
-  Primary_Languages: ["Python 3.11+", "TypeScript", "JavaScript", "Dart", "PHP"]
-  Frameworks_and_Tools: ["FastAPI", "React 19", "Flutter", "React Native", "Laravel", "Docker", "PostgreSQL", "Redis"]
-  Design_Principles: "Clean Architecture, Deterministic Pipelines, Least Privilege, Zero Trust"
-```
-
----
-
-### 🔬 Highlighted Projects
+### Selected Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🛡️ <a href="https://github.com/Kreesten-hsh/SentinelSOC">SentinelSOC</a></h4>
-      <p><b>Tier-2/3 SOC Alert Triage & Incident Investigation Engine</b></p>
-      <p>Consumes raw security telemetry (SIEM/IDS/EDR), extracts IOCs, queries multi-source logs (Fortinet, Sysmon EID 1, Suricata, Windows Events), and reconstructs the causal attack sequence with deterministic severity scoring.</p>
+      <h4><a href="https://github.com/Kreesten-hsh/CotonouGemsAPP">CotonouGemsAPP</a></h4>
+      <p><b>Cross-Platform Urban Discovery Mobile App (Android &amp; iOS)</b></p>
+      <p>Vertical discovery feed, mood and budget search, geolocation maps, offline Hive cache, Firebase Auth, Express/MongoDB REST backend, and signed APK/AAB/IPA builds.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python_3.11+-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-        <img src="https://img.shields.io/badge/React_19_+_Vite-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Tests-79%2F79_Passing-success?style=flat-square" />
+        <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Dart-0F172A?style=flat-square&logo=dart&logoColor=2DD4BF" alt="Dart" />
+        <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=node.js&logoColor=4ADE80" alt="Node.js" />
+        <img src="https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=4ADE80" alt="MongoDB" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🇧🇯 <a href="https://github.com/Kreesten-hsh/BENIN-CYBER-SHIELD">BENIN CYBER SHIELD</a></h4>
-      <p><b>Cross-Surface Mobile Fraud Detection & Triage Platform</b></p>
-      <p>Integrated cybersecurity platform unifying a citizen verification portal, a national supervision dashboard, an SME brand defense console, and an Android Flutter passive notification listener.</p>
+      <h4><a href="https://github.com/Kreesten-hsh/Suztech">Suztech Platform</a></h4>
+      <p><b>Production 3-in-1 Business Web Platform &amp; Back-Office</b></p>
+      <p>Full-stack monolith coupling Laravel 12, Inertia.js v2, and React 18 with RBAC authentication, CSRF protection, Pest PHP tests, and multi-stage Nginx/PHP-FPM Docker deployment.</p>
       <p>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🔑 <a href="https://github.com/Kreesten-hsh/keyed">keyed</a></h4>
-      <p><b>In-Process FastAPI API Key Authentication & Rate Limiting</b></p>
-      <p>Lightweight authentication library storing only salted hashes in PostgreSQL. Enforces scopes, instantaneous revocation, and sliding-window rate limits without external cloud proxies.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python_3.11+-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/SQLAlchemy_2.0-D71F00?style=flat-square" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>💎 <a href="https://github.com/Kreesten-hsh/CotonouGemsAPP">Cotonou Gems</a></h4>
-      <p><b>Mobile Urban Discovery & Recommendation App (Flutter)</b></p>
-      <p>Full-stack mobile application featuring dynamic discovery feeds, ambiance-based search, offline caching, and responsive UI architecture built with Flutter, Express.js, and MongoDB.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+        <img src="https://img.shields.io/badge/Laravel_12-0F172A?style=flat-square&logo=laravel&logoColor=F87171" alt="Laravel 12" />
+        <img src="https://img.shields.io/badge/React_18-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="React 18" />
+        <img src="https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker" />
+        <img src="https://img.shields.io/badge/Pest_PHP-0F766E?style=flat-square" alt="Pest PHP" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🛡️ <a href="https://github.com/Kreesten-hsh/AdShield">AdShield</a></h4>
-      <p><b>Local VPN Loopback & Network Telemetry Filter</b></p>
-      <p>Cross-platform mobile application utilizing React Native CLI and TypeScript to intercept malicious tracker domains and telemetry requests locally on Android and iOS devices.</p>
+      <h4><a href="https://github.com/Kreesten-hsh/BENIN-CYBER-SHIELD">BENIN-CYBER-SHIELD</a></h4>
+      <p><b>Multi-Surface Mobile Fraud Detection &amp; Triage Platform</b></p>
+      <p>BSc thesis project (Distinction): citizen/admin/SME React 19 consoles, FastAPI + PostgreSQL + Redis backend with Playwright worker, and a Flutter Android app using <code>NotificationListenerService</code> with SQLite offline queue.</p>
       <p>
-        <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Mobile_Privacy-00FF88?style=flat-square&logoColor=black" />
+        <img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=2DD4BF" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/React_19-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="React 19" />
+        <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=60A5FA" alt="PostgreSQL" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🏢 <a href="https://github.com/Kreesten-hsh/Suztech">Suztech Platform</a></h4>
-      <p><b>Modern Monolith for Digital Services & Administration</b></p>
-      <p>Production web platform coupling Laravel 12, Inertia.js v2, and React 18 with role-based access control, responsive interfaces, and containerized Docker runtime.</p>
+      <h4><a href="https://github.com/Kreesten-hsh/AdShield">AdShield</a></h4>
+      <p><b>Local VPN Loopback Privacy Filter (React Native CLI)</b></p>
+      <p>Bare-workflow React Native application in strict TypeScript bridging to Android <code>VpnService</code> to block tracker DNS requests locally without external proxy servers, with AsyncStorage metrics.</p>
       <p>
-        <img src="https://img.shields.io/badge/Laravel_12-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-        <img src="https://img.shields.io/badge/Inertia.js_v2-9553E9?style=flat-square&logo=inertia&logoColor=white" />
-        <img src="https://img.shields.io/badge/React_18-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+        <img src="https://img.shields.io/badge/React_Native-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="React Native" />
+        <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=60A5FA" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Android_VpnService-0F766E?style=flat-square" alt="Android VpnService" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Kreesten-hsh/keyed">keyed</a></h4>
+      <p><b>In-Process FastAPI API Key Auth &amp; Rate Limiting</b></p>
+      <p>Python library storing salted key hashes in PostgreSQL via SQLAlchemy 2.0 and Alembic, enforcing scopes, instant revocation, and sliding-window rate limits checked by <code>pytest</code>, <code>mypy</code>, and <code>ruff</code>.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python_3.11+-0F172A?style=flat-square&logo=python&logoColor=FACC15" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=2DD4BF" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/SQLAlchemy_2.0-0F172A?style=flat-square" alt="SQLAlchemy" />
+        <img src="https://img.shields.io/badge/mypy-checked-0F766E?style=flat-square" alt="mypy" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Kreesten-hsh/SentinelSOC">SentinelSOC</a></h4>
+      <p><b>Deterministic Alert Triage Engine &amp; React 19 Dashboard</b></p>
+      <p>7-stage causal log correlation and hybrid scoring engine (explicit rules + Scikit-Learn) paired with a React 19 TypeScript interface, verified against Splunk BOTS v1 scenarios.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python_3.11+-0F172A?style=flat-square&logo=python&logoColor=FACC15" alt="Python" />
+        <img src="https://img.shields.io/badge/React_19-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="React 19" />
+        <img src="https://img.shields.io/badge/pytest-79%2F79_passing-0F766E?style=flat-square" alt="79/79 tests passing" />
       </p>
     </td>
   </tr>
@@ -132,47 +117,35 @@ Environment_and_Stack:
 
 ---
 
-### 🛠️ Technical Capabilities Matrix
+### Verified Certifications
 
-```
-┌── [ BACKEND & TELEMETRY ] ────────────────────────────────────────────────────────┐
-│  • Python (FastAPI, Pytest, Pydantic, SQLAlchemy) • Multi-Source Log Parsing       │
-│  • Causal Correlation & Incident Triage Engines   • SQL (PostgreSQL, SQLite, MySQL)│
-│  • Redis Caching & Asynchronous Task Queues       • Reverse Proxying & Nginx       │
-└───────────────────────────────────────────────────────────────────────────────────┘
-
-┌── [ MOBILE & FRONTEND ] ──────────────────────────────────────────────────────────┐
-│  • Flutter & Dart (Cross-Platform Mobile Dev)     • React 19 / TypeScript / Vite   │
-│  • React Native CLI (Local Loopback Filtering)    • Inertia.js & Laravel Ecosystem │
-│  • State Management (Provider, Context, Hooks)    • Responsive UI / CSS Architecture│
-└───────────────────────────────────────────────────────────────────────────────────┘
-
-┌── [ INFRASTRUCTURE & SECURITY ] ──────────────────────────────────────────────────┐
-│  • Linux Environment (Debian, Mint, Hardening)    • Docker & Multi-Container Stacks│
-│  • OWASP Top 10 (Web Security & Threat Models)    • Git Workflows & Automated Tests│
-│  • Zero Trust Architecture & Principle of Least Privilege                          │
-└───────────────────────────────────────────────────────────────────────────────────┘
-```
+| Certification | Focus | Issuer | Date |
+|---|---|---|---|
+| Advanced Software Engineering Simulation | Architecture, Relational DB, Data Structures | Walmart Global Tech (Forage) | Sept. 2026 |
+| Tools of the Trade: Linux and SQL | Linux CLI, SQL queries | Google / Coursera | Aug. 2026 |
+| Machine Learning with Python (~300h) | Data analysis, ML pipelines | freeCodeCamp | Aug. 2026 |
+| Google AI Professional Certificate | 7 courses including AI for App Building | Google / Coursera | Jul. 2026 |
+| Responsive Web Design (~300h) | HTML5, CSS3, Responsive layouts | freeCodeCamp | Sept. 2025 |
+| Web &amp; Mobile Development Internship | React.js, React Native Expo, Laravel | TPapy Educational Foundation | Sept. 2025 |
 
 ---
 
-### 📊 Activity & Contributions
+### Contribution Activity
 
 <div align="center">
-
-<!-- GITHUB CONTRIBUTION SNAKE ANIMATION -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kreesten-hsh/Kreesten-hsh/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kreesten-hsh/Kreesten-hsh/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Kreesten-hsh/Kreesten-hsh/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kreesten-hsh/Kreesten-hsh/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kreesten-hsh/Kreesten-hsh/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Kreesten-hsh/Kreesten-hsh/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </div>
 
----
+<br/>
 
 <div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Footer Divider"/>
-  <br/>
-  <sub>© <b>Kreesten Eddy Agboton</b> • Software & Cybersecurity Portfolio</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+    <img src="./assets/footer-light.svg" width="100%" alt="Footer Divider" />
+  </picture>
 </div>
